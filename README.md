@@ -10,7 +10,7 @@
 
 ---
 
-I am a nuclear engineering graduate researcher building research-oriented Python tools for reactor physics, numerical analysis, and scientific machine learning. My projects emphasize transparent methods, reproducible experiments, and verification against analytical or numerical benchmarks.
+I am an undergraduate researcher in nuclear engineering building research-oriented Python tools for reactor physics, numerical analysis, and scientific machine learning. My projects emphasize transparent methods, reproducible experiments, and verification against analytical or numerical benchmarks.
 
 ## Selected work
 
